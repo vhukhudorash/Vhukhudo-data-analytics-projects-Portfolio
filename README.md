@@ -79,11 +79,11 @@ Developed an interactive Power BI dashboard analysing 2,000 simulated customer f
 
 ### Dashboard Preview
 
-![Customer Insights Dashboard](Customer_Insights_Dashboard.png)
+![Customer Insights Dashboard](01_Power_BI/Power%20BI%20screenshots/Customer_Insights_Dashboard.png)
 
 ### Insights & Recommendations
 
-![Insights and Recommendations](Customer_Insights_Recommendations.png)
+![Insights and Recommendations](01_Power_BI/Power%20BI%20screenshots/Customer_Insights_Recommendations.png)
 
 
 **[Browse all Power BI project files and screenshots](01_Power_BI/)** · **[Read Power BI project notes](01_Power_BI/README.md)**
