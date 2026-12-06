@@ -88,17 +88,27 @@ Developed an interactive Power BI dashboard analysing 2,000 simulated customer f
 
 **[Browse all Power BI project files and screenshots](01_Power_BI/)** · **[Read Power BI project notes](01_Power_BI/README.md)**
 
+
+
+
+
 ## Excel project
 
 **Data Cleaning and Pivot Analysis** — [Explore the Excel folder](02_Excel/)
 
 This project covers cleaning messy data, removing duplicate or junk rows, creating summaries and charts, and exploring sales patterns with spreadsheet tools. The workbook's cleaning summary reports 261 source rows with Order IDs, 240 cleaned orders and 21 rows removed.
 
+
+
+
+
 ## SQL project
 
 **HR Employee Analytics** — [Explore the SQL folder](03_SQL/)
 
 A SQL Server project with related `Departments`, `Employees` and `TrainingRecords` tables. It demonstrates database design, joins, filtering, aggregation, analysis and safe data changes with transactions. The sample data is fictional.
+
+
 
 ## How to view the projects
 
