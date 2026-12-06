@@ -62,6 +62,30 @@ I hold **Microsoft Data Analysis with SQL, Excel and Power BI Professional Certi
 
 ![Marketing Insights and Recommendations](01_Power_BI/Power%20BI%20screenshots/Screenshot%202026-11-19%20151342.png)
 
+
+## Customer Insights & Feedback Dashboard
+
+Developed an interactive Power BI dashboard analysing 2,000 simulated customer feedback records across nine South African provinces.
+
+**Key areas of analysis:**
+- Customer Satisfaction (CSAT)
+- Net Promoter Score (NPS)
+- Customer sentiment analysis
+- Complaint management and resolution
+- Departmental performance
+- Business insights and recommendations
+
+**Tools used:** Power BI, DAX, Power Query and Excel.
+
+### Dashboard Preview
+
+![Customer Insights Dashboard](Customer_Insights_Dashboard.png)
+
+### Insights & Recommendations
+
+![Insights and Recommendations](Customer_Insights_Recommendations.png)
+
+
 **[Browse all Power BI project files and screenshots](01_Power_BI/)** · **[Read Power BI project notes](01_Power_BI/README.md)**
 
 ## Excel project
