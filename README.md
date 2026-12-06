@@ -63,7 +63,7 @@ I hold **Microsoft Data Analysis with SQL, Excel and Power BI Professional Certi
 ![Marketing Insights and Recommendations](01_Power_BI/Power%20BI%20screenshots/Screenshot%202026-11-19%20151342.png)
 
 
-## Customer Insights & Feedback Dashboard
+## 6. Customers Insights & Feedback Dashboard
 
 Developed an interactive Power BI dashboard analysing 2,000 simulated customer feedback records across nine South African provinces.
 
